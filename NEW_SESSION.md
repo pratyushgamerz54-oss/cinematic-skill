@@ -23,6 +23,29 @@ saanp/, tut/ (तूतनख़ामुन) और area51/ (एरिया 51
 Topic: <यहाँ अपना topic लिखें>
 ```
 
+## अधूरा काम आगे बढ़ाने के लिए (Turning Points, 30 Nov 2026)
+
+```
+पहले ये चलाओ: git fetch origin ccr-961c9e25-hkgvpl && git merge --no-edit FETCH_HEAD
+(पिछला सारा काम branch ccr-961c9e25-hkgvpl पर है: mod/ फ़ोल्डर, नए order।)
+फिर HANDOFF.md और CLAUDE.md पूरा पढ़ो, ख़ास कर CLAUDE.md का "Visual orders" और HANDOFF.md का 18d, 18e, 18f।
+
+चल रहा topic: "पाँच पल, जिन्होंने दुनिया बदल दी" (World-Changing Turning Points), फ़ोल्डर mod/।
+पाँच पल: साराजेवो 1914, पेनिसिलिन 1928, B-59/आर्खिपोव 1962, पेत्रोव 1983, बर्लिन 1989।
+स्क्रिप्ट मंज़ूर है (फ़िल्म 38 लाइनें ~4:15, रील 10 लाइनें ~64 s), mod/tools/gen_script.py से बनती है।
+
+अब ये करो:
+1. mod/ को CLAUDE.md के "Visual orders" के हिसाब से दोबारा बनाओ:
+   - हर अलग लाइन/बात के लिए अलग 3D मॉडल (एक ही 3D clip कई लाइनों पर नहीं, सिर्फ़ उसी जगह/चीज़ की बात हो तब दोबारा)।
+   - 3D globe की जगह immersive animated 2D map (globe.json वाले shots हटाओ); सीमा के लिए 2D map, जगह समझाने के लिए 3D।
+   - समझाने वाली हर चीज़ (पनडुब्बी, टॉरपीडो, पेट्री डिश, बंकर, कार, दीवार) का high-poly, अच्छे texture वाला 3D मॉडल।
+   - हर शब्द पर नया visual, सिर्फ़ text वाला frame नहीं; presentation, background, text style area51/tut से अलग और नया।
+2. मेरी आवाज़ आने पर Whisper (open-source, container में) से शब्द-दर-शब्द timing निकालो और उसी पर visual बिठाओ, ताकि आवाज़, text और scene एक साथ चलें।
+3. अगर मैं कहूँ "बिना आवाज़ render करो": mod/tools/est_timing.py से अनुमानित timing, फिर film (1920x1080) और reel (1080x1920) का silent MP4 और timing_sheet.md दो।
+4. फिर sound, render, captions, SRT, share copies, thumbnails, भेजो, commit + push।
+हर नया order HANDOFF.md और CLAUDE.md में सेव करो।
+```
+
 ## सबसे छोटा version (अब यही काफ़ी है)
 
 ```

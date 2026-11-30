@@ -12,21 +12,19 @@ Last updated: 26 Nov 2026. All work is on `main` (the user asked for it, so new 
 
 ---
 
-## NOW (26 Nov 2026): where the work stands, and how to continue
+## NOW (30 Nov 2026): where the work stands, and how to continue
 
-**Area 51 (`area51/`) is the newest and most complete reference.** Everything up to the final render is built and
-committed: scripts (approved), voice (split), all assets, `scene.py`, `reel/scene.py`, sound mixes.
-The final 1080p render was running when the session ended. **To finish it, a new session runs one command:**
+**All recent work is on branch `ccr-961c9e25-hkgvpl`** (not yet on main). A new session first runs
+`git fetch origin ccr-961c9e25-hkgvpl && git merge --no-edit FETCH_HEAD`.
 
-    bash area51/tools/finish.sh
+**Current topic: पाँच पल, जिन्होंने दुनिया बदल दी (`mod/`, World-Changing Turning Points, ~4 min).** Scripts approved
+(film 38 lines ~4:15, reel 10 lines ~64 s; `mod/tools/gen_script.py`). The user waits for the film to be rebuilt
+under the new **"Visual orders"** in `CLAUDE.md` (18e below): a new 3D model per line, animated 2D maps instead of
+globes, detailed high-poly 3D, Whisper word timing for sync, a fresh look, almost no text-only frames.
+The user stopped all work on 30 Nov (18f). The user may record the voice themselves, or ask for a silent render
+(`mod/tools/est_timing.py` + `timing_sheet.md`). The resume block to paste is in `NEW_SESSION.md`.
 
-It renders the film (skips if `area51/out/film_raw.mp4` exists) and the reel, burns captions (film: clean;
-reel: highlighter), writes both SRTs, makes the share copies (`*_share.mp4`, the only mp4s in git) and a
-check sheet `area51/out/check_every_10s.jpg` (look at it before sending). Then send to the user: film with captions,
-caption-free copy, `captions.srt`, reel + `captions_reel.srt`, `out/thumbnail_youtube.jpg`, `out/thumbnail_reel.jpg`.
-Commit and push (files over 100 MB stay out: `out/*.mp4` is ignored except `*_share.mp4`).
-
-**A new topic from the user = start the full package at once**, following the playbook below (copy `area51/`).
+**Area 51 (`area51/`)** is built up to the final render: `bash area51/tools/finish.sh` renders and finishes it.
 
 ## PLAYBOOK: the exact order that worked for Area 51 (copy it for every topic)
 
