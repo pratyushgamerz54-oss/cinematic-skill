@@ -419,6 +419,9 @@ The user stopped all work on 30 Nov (18f). The user may record the voice themsel
     timeline, human-centric, explainer). Direction approved (signature idea "एक धागा": one glowing line from Karachi
     to Omble at Girgaum Chowpatty, and back as the evidence). Script v1 in `m2611/SCRIPT.md`, waiting for approval
     and the user's `REEL` voice file.
+22. (30 Nov 2026) "Mai script me voiceover wale part me changes kar sakta hu, to jo nayi audio aayegi uske hisab se
+    aage ka kaam karna": the recording, not the script, decides the final wording. Transcribe it, follow it,
+    list the differences and fact-check new claims.
 
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
