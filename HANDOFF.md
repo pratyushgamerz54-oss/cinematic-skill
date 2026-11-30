@@ -1,5 +1,13 @@
 # HANDOFF — read this first in every new session
 
+> **30 Nov 2026 — RULES CHANGED.** The user replaced every earlier standing order with
+> [`MASTER_PROMPT.md`](MASTER_PROMPT.md) ("Purane niyam hatao, naye format pe shift ho jao, lekin apni skill mat
+> bhulo"). `CLAUDE.md` now only points to it and lists the toolkit. In this file, the PLAYBOOK and §4 are still the
+> technical how-to (commands, tools, environment); the creative rules in §0, §3 and "Pending" (fixed intro, one
+> stop, 5:18, 50 lines, fixed reel format, globes, dark thriller look) **no longer apply** and are kept only as
+> history. When the user resumes `mod/` or `area51/`, redo them under MASTER_PROMPT.md (ask the video type,
+> then the three approvals).
+
 **Hinglish summary for the user:** Is repo mein ek poora documentary system bana hai. Aap sirf ek topic
 bhejenge, to Claude script, awaaz, photos, 3D, map, motion graphics, film, reel, captions aur thumbnails
 sab banayega. Aapke saare order neeche aur `CLAUDE.md` mein likhe hain. Pehli film "पिछवाड़े के साँप"
@@ -306,7 +314,7 @@ The user stopped all work on 30 Nov (18f). The user may record the voice themsel
 7. Check a frame every 10 s. Send the film, reel, caption-free copy, SRTs and thumbnails. Commit and push
    (keep files over 100 MB out of git).
 
-## 3. Every instruction the user gave, in order (all still apply unless replaced)
+## 3. Every instruction the user gave, in order (history: items 1-18f were REPLACED by item 19)
 1. Install the cinematic-skill repo, its requirements and setup scripts.
 2. Install skills for documentary style, investigation style, 3D elements, 2D and 3D motion graphics, map
    animation and all kinds of animation, plus anything else needed for a better documentary. They must work
@@ -399,6 +407,12 @@ The user stopped all work on 30 Nov (18f). The user may record the voice themsel
     sarajevo, carib, dish, sub (bunker, berlin not yet); HyperFrames not rendered; 22 photos in; footage not
     downloaded (Wikimedia 429); draft `mod/scene.py` and `tools/est_timing.py` (estimated timing) written. When
     the user resumes, apply the visual orders above to `mod/` (it still uses globes and reused 3D clips).
+
+19. (30 Nov 2026) **New rulebook: `MASTER_PROMPT.md`.** "Ab mai tere ko ek file bheju ga tu uske hisaab se
+    chalega... usi kaa baat manega"; then "Purane niyama hatao be naye format pe shift ho jao lekin apki skill mat
+    bhulo". All earlier creative rules are removed; only the skills and tools stay. Workflow: ask the video type →
+    approval 1 (direction + signature visual idea) → approval 2 (full Hindi script) → voice → approval 3
+    (scene-by-scene plan from the real audio) → autonomous production to the final render.
 
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
