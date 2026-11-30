@@ -25,10 +25,9 @@ The user stopped all work on 30 Nov (18f). The user may record the voice themsel
 (`mod/tools/est_timing.py` + `timing_sheet.md`). The resume block to paste is in `NEW_SESSION.md`.
 
 **Silent MP4 render in progress (30 Nov 2026, user: "tu sirf hamko mp4 file de"; the user adds the audio):**
-done: all 3D clips except berlin (recording was running), 22 photos, `mod/scene.py` + `mod/reel/scene.py` (probed,
+done: ALL 3D clips (berlin too) and hf_graphics.mp4 (59 s), 22 photos, `mod/scene.py` + `mod/reel/scene.py` (probed,
 fixed), estimated timing (`tools/est_timing.py` -> `audio/timing.json`, `timing_sheet.md`). To finish, run in order:
-  cd mod && bash tools/record_all.sh            # berlin.mp4 (skips the recorded ones)
-  bash tools/after_rec.sh                       # HyperFrames -> assets/clips/hf_graphics.mp4
+  cd mod   # (berlin and HyperFrames are already done)
   (filter clips.json to existing files as done before, or just make sure every file exists) python3 ../skills/cinematic-film/scripts/prep_clips.py --project .
   python3 ../skills/cinematic-film/scripts/render.py --project . --size 1920x1080 --out out/film_silent.mp4 ; true
   python3 ../skills/cinematic-film/scripts/render.py --project reel --size 1080x1920 --out out/reel_silent.mp4 ; true
