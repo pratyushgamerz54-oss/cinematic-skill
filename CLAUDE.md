@@ -18,7 +18,10 @@ to execute what `MASTER_PROMPT.md` asks for; they never override it.
    script / visuals / editing (1-2 lines each), and **one signature visual idea**, saying what is different from
    the previous videos and why.
 3. **Approval 2 — full Hindi voice-over script** (natural conversational Hindi, no greeting, strongest hook first).
-4. Voice-over arrives → analyse the real audio (Whisper word timestamps) → **Approval 3 — scene-by-scene plan**
+4. Voice-over arrives → **first clean it to studio quality** (user, 30 Nov 2026: "surrounding noise hata dena...
+   studio level mic... emotion bhi"): `tools/studio_voice.sh in.mp3 out.wav` (ElevenLabs Audio Isolation, then
+   denoise, de-ess, warm/presence EQ, light compression, -16 LUFS). Keep every emotion, pause and whisper: no heavy
+   compression, never change speed or pitch. Listen-check before and after; work only from the cleaned file. Then analyse the real audio (Whisper word timestamps) → **Approval 3 — scene-by-scene plan**
    in the §33.18 format.
 5. Then execute to the final render without further stops (only a missing credential, payment or input stops it):
    assets with licences → visuals → animation → edit → sound → grade → render → QC → deliver.

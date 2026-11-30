@@ -413,6 +413,12 @@ The user stopped all work on 30 Nov (18f). The user may record the voice themsel
     bhulo". All earlier creative rules are removed; only the skills and tools stay. Workflow: ask the video type →
     approval 1 (direction + signature visual idea) → approval 2 (full Hindi script) → voice → approval 3
     (scene-by-scene plan from the real audio) → autonomous production to the final render.
+20. (30 Nov 2026) **Every voice-over the user sends gets cleaned first:** remove surrounding noise and make it sound
+    recorded on a studio-level mic, keeping (and not flattening) the emotion. `tools/studio_voice.sh`.
+21. (30 Nov 2026) Topic **26/11 Mumbai attacks, 1-minute reel** (`m2611/`), type = all four (investigation,
+    timeline, human-centric, explainer). Direction approved (signature idea "एक धागा": one glowing line from Karachi
+    to Omble at Girgaum Chowpatty, and back as the evidence). Script v1 in `m2611/SCRIPT.md`, waiting for approval
+    and the user's `REEL` voice file.
 
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
