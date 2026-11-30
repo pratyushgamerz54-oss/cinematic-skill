@@ -206,6 +206,25 @@ graphic). Clips go full-frame by `screen()` + `into()` as in `saanp/scene.py`.
   stories, the user chose **several turning points in one film** (five here), each with its own hook into the next.
   Scripts are written by `mod/tools/gen_script.py` (copy it for new topics).
 
+## Visual orders (user, 28-30 Nov 2026; keep doing this from the next film on)
+
+- **No 3D model reused for a different line or subject.** Each line that talks about a different thing gets its own
+  3D model. Reuse a model only when the line is about the same place, location or object again.
+- **Strict sync with the voice:** scene, on-screen text and voice must land together, never a visual before or after
+  its words. Time every visual from the user's real recording with **Whisper word timestamps** (open-source
+  Whisper or faster-whisper, run locally in the container) instead of letter-share estimates.
+- **Maps: an immersive animated 2D map** replaces the 3D globe and the plain 2D map. If it cannot be built in code,
+  take a free-licence one from the internet (credit it). Use the map for country or area boundaries; use **3D only
+  when a place has to be understood** (terrain, layout, a site).
+- **3D models in detail:** wherever something must be explained (how an object works, how a plan was carried out,
+  what a thing looked like), build a **high-poly, well-textured 3D model** (Blender through an MCP connection if
+  needed). It should read clearly as 3D and be understandable, not a fully realistic 3D movie.
+- **Every video looks new:** the presentation (how images and video are shown), the backgrounds and the text style
+  change from video to video and get better, so nothing feels repeated.
+- **Very little text alone on screen:** never a frame with only text. Every line gets a visual, an information
+  graphic or a 3D model that explains it, and **something new lands on almost every word** so the viewer never
+  wants to skip.
+
 ## Practical notes
 
 - Hindi (Devanagari) is shaped by the engine (and label bars now reach vowel signs below the line). Give

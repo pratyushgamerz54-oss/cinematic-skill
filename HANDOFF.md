@@ -384,6 +384,18 @@ Commit and push (files over 100 MB stay out: `out/*.mp4` is ignored except `*_sh
     chittha; **3D-style 2D map animation** (colourful from the internet if possible, plain 2D fine); **3D must be
     used** ("uske bina samajh nahi aayega"); real video where available. User picked **5 turning points in one film**.
 
+18e. (28-30 Nov 2026) **Visual orders** (see `CLAUDE.md` "Visual orders"): a new 3D model per line/subject,
+    reuse only for the same place or object; voice, text and visuals in strict sync, timed with Whisper word
+    timestamps from the user's recording; an immersive animated 2D map instead of the 3D globe and the plain 2D map
+    (internet if needed); 2D map for boundaries, 3D to understand a place; detailed high-poly textured 3D models
+    for anything explained (Blender MCP if needed), clearly 3D but not a 3D movie; a new presentation,
+    backgrounds and text style in every video; almost no text-only frames, something new on every word.
+18f. (30 Nov 2026) Silent MP4 render of the Turning Points film and reel was asked for (the user adds the audio);
+    then the user said **"Stop all work"**: all jobs stopped before any render. State: 3D clips recorded for
+    sarajevo, carib, dish, sub (bunker, berlin not yet); HyperFrames not rendered; 22 photos in; footage not
+    downloaded (Wikimedia 429); draft `mod/scene.py` and `tools/est_timing.py` (estimated timing) written. When
+    the user resumes, apply the visual orders above to `mod/` (it still uses globes and reused 3D clips).
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.

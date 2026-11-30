@@ -146,84 +146,144 @@
    "what": "MRBM Launch Site 1, San Cristobal, 25 Oct 1962",
    "kind": "photo",
    "commons": "File:MRBM Launch Site 1, 25 October 1962.jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P11_MRBM_Launch_Site_1_25_October_1962.jpg",
+   "source": "https://commons.wikimedia.org/wiki/MRBM_Launch_Site_1%2C_25_October_1962.jpg",
+   "credit": "United States Department of Defense (JFK Library)",
+   "license": "Public domain",
+   "license_ok": true
   },
   {
    "id": "P12",
    "what": "Kennedy signs the Cuba quarantine proclamation, 23 Oct 1962",
    "kind": "photo",
    "commons": "File:Signing Cuba Quarantine Proclamation. President Kennedy. White House, Oval Office. - NARA - 194218.jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P12_Signing_Cuba_Quarantine_Proclamation_President_K.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Signing_Cuba_Quarantine_Proclamation._President_Kennedy._White_House%2C_Oval_Office._-_NARA_-_194218.jpg",
+   "credit": "Robert LeRoy Knudsen, White House (NARA 194218)",
+   "license": "Public domain",
+   "license_ok": true
   },
   {
    "id": "P13",
    "what": "Soviet submarine B-59 forced to the surface near Cuba, 28-29 Oct 1962 (US Navy)",
    "kind": "photo",
    "commons": "File:Soviet b-59 submarine.jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P13_Soviet_b_59_submarine.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Soviet_b-59_submarine.jpg",
+   "credit": "U.S. Navy photographer (NARA)",
+   "license": "Public domain",
+   "license_ok": true
   },
   {
    "id": "P14",
    "what": "Vasili Arkhipov",
    "kind": "photo",
    "commons": "File:Vasili Arkhipov (cropped).jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P14_Vasili_Arkhipov_cropped_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Vasili_Arkhipov_%28cropped%29.jpg",
+   "credit": "Image courtesy Olga Arkhipova",
+   "license": "CC BY-SA 4.0",
+   "license_ok": true
   },
   {
    "id": "P15",
    "what": "Stanislav Petrov, 2016",
    "kind": "photo",
    "commons": "File:Stanislaw-jewgrafowitsch-petrow-2016.jpg",
-   "grade": "natural"
+   "grade": "natural",
+   "file": "P15_Stanislaw_jewgrafowitsch_petrow_2016.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Stanislaw-jewgrafowitsch-petrow-2016.jpg",
+   "credit": "Queery-54",
+   "license": "CC BY-SA 4.0",
+   "license_ok": true
   },
   {
    "id": "P16",
    "what": "Günter Schabowski at the press conference, 9 Nov 1989 (Bundesarchiv 183-1989-1109-030)",
    "kind": "photo",
    "commons": "File:Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P16_Bundesarchiv_Bild_183_1989_1109_030_Berlin_Schab.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Bundesarchiv_Bild_183-1989-1109-030%2C_Berlin%2C_Schabowski_auf_Pressekonferenz.jpg",
+   "credit": "Thomas Lehmann, Bundesarchiv Bild 183-1989-1109-030",
+   "license": "CC BY-SA 3.0 de",
+   "license_ok": true
   },
   {
    "id": "P17",
    "what": "Schabowski's own note for the press conference, 9 Nov 1989",
    "kind": "photo",
    "commons": "File:Schabowski-notizzettel.jpg",
-   "grade": "natural"
+   "grade": "natural",
+   "file": "P17_Schabowski_notizzettel.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Schabowski-notizzettel.jpg",
+   "credit": "Günter Schabowski (scan: Haus der Geschichte)",
+   "license": "CC BY-SA 3.0",
+   "license_ok": true
   },
   {
    "id": "P18",
    "what": "People on the Berlin Wall at the Brandenburg Gate, 9 Nov 1989",
    "kind": "photo",
    "commons": "File:BerlinWall-BrandenburgGate.jpg",
-   "grade": "natural"
+   "grade": "natural",
+   "file": "P18_BerlinWall_BrandenburgGate.jpg",
+   "source": "https://commons.wikimedia.org/wiki/BerlinWall-BrandenburgGate.jpg",
+   "credit": "Sue Ream",
+   "license": "CC BY 3.0",
+   "license_ok": true
   },
   {
    "id": "P19",
    "what": "East German workers building the Berlin Wall, 20 Nov 1961",
    "kind": "photo",
    "commons": "File:Berlin Wall 1961-11-20.jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P19_Berlin_Wall_1961_11_20.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Berlin_Wall_1961-11-20.jpg",
+   "credit": "National Archives",
+   "license": "Public domain",
+   "license_ok": true
   },
   {
    "id": "P20",
    "what": "On the Berlin Wall, 16 Nov 1989",
    "kind": "photo",
    "commons": "File:Juggling on the Berlin Wall 1a.jpg",
-   "grade": "natural"
+   "grade": "natural",
+   "file": "P20_Juggling_on_the_Berlin_Wall_1a.jpg",
+   "source": "https://commons.wikimedia.org/wiki/Juggling_on_the_Berlin_Wall_1a.jpg",
+   "credit": "Yann Forget (derivative)",
+   "license": "CC BY-SA 3.0",
+   "license_ok": true
   },
   {
    "id": "P21",
    "what": "Kennedy meets the reconnaissance pilots, 30 Oct 1962",
    "kind": "photo",
    "commons": "File:LeMay Cuban Missile Crisis.jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P21_LeMay_Cuban_Missile_Crisis.jpg",
+   "source": "https://commons.wikimedia.org/wiki/LeMay_Cuban_Missile_Crisis.jpg",
+   "credit": "Cecil Stoughton, White House (JFK Library)",
+   "license": "Public domain",
+   "license_ok": true
   },
   {
    "id": "P22",
    "what": "Berlin Wall 1961-1989 (IWM HU99516)",
    "kind": "photo",
    "commons": "File:The Berlin Wall 1961 - 1989 HU99516.jpg",
-   "grade": "bw"
+   "grade": "bw",
+   "file": "P22_The_Berlin_Wall_1961_1989_HU99516.jpg",
+   "source": "https://commons.wikimedia.org/wiki/The_Berlin_Wall_1961_-_1989_HU99516.jpg",
+   "credit": "Horst Siegmann (IWM HU99516)",
+   "license": "Public domain",
+   "license_ok": true
   }
  ]
 }
