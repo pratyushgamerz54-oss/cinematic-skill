@@ -23,6 +23,17 @@ saanp/, tut/ (तूतनख़ामुन) और area51/ (एरिया 51
 Topic: <यहाँ अपना topic लिखें>
 ```
 
+## बिना आवाज़ वाला MP4 पूरा करने के लिए (30 Nov 2026)
+
+```
+पहले ये चलाओ: git fetch origin ccr-961c9e25-hkgvpl && git merge --no-edit FETCH_HEAD
+फिर HANDOFF.md का "NOW" हिस्सा पढ़ो ("Silent MP4 render in progress")।
+पाँच पल (mod/) की फ़िल्म और रील का बिना आवाज़ वाला MP4 बनाना है, आवाज़ मैं ख़ुद लगाऊँगा।
+HANDOFF में लिखे क्रम से चलाओ: berlin 3D recording → HyperFrames render → prep_clips → film render (1920x1080) → reel render (1080x1920)।
+फिर मुझे भेजो: film_silent.mp4, reel_silent.mp4, और दोनों timing_sheet.md। फिर commit + push।
+1989 का footage न मिले तो इंतज़ार मत करना।
+```
+
 ## अधूरा काम आगे बढ़ाने के लिए (Turning Points, 30 Nov 2026)
 
 ```
