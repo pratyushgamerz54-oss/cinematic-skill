@@ -26,6 +26,8 @@ Last updated: 26 Nov 2026. All work is on `main` (the user asked for it, so new 
 `voice-over/script_v1.md` (film, ~16,700 chars, ~25 min estimate, 10 recording files P00-P08 with P05a/P05b),
 `voice-over/reel_script_v1.md` (~780 chars, ~60-68 s, one file REEL), `voice-over/humanizer_changes.md`,
 `research/evidence.md` (38 claims). Next: on approval, wait for the user's recordings; no production before them.
+Update: the user sent their own script (`voice-over/user_script_v1.pdf`, ~28-31 min est.); review with 7 fact fixes in
+`voice-over/user_script_review.md`. Next: the user records it; the recording decides.
 
 ## Earlier (30 Nov 2026): where the work stood
 
