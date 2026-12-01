@@ -21,3 +21,5 @@ assets/clips/*.part.mp4
 assets/tiles/
 assets/footage/*.webm
 assets/prep/
+assets/clips/work-*/
+assets/clips/.hf_*/

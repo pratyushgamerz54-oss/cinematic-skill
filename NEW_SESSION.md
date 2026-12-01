@@ -11,3 +11,11 @@ HANDOFF.md का PLAYBOOK सिर्फ़ technical तरीक़े क�
 
 Topic: <यहाँ अपना topic लिखें>
 ```
+
+## अधूरा काम: पाँच पल (mod/) का बिना आवाज़ वाला MP4 (30 Nov 2026, अब main पर)
+
+```
+HANDOFF.md का "NOW" हिस्सा पढ़ो ("Silent MP4 render in progress")। सारे 3D clips और HyperFrames बन चुके हैं।
+क्रम: prep_clips → film render (1920x1080) → reel render (1080x1920)। फिर film_silent.mp4, reel_silent.mp4 और
+दोनों timing_sheet.md भेजो, फिर commit + push।
+```
