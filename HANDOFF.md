@@ -485,6 +485,10 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
     twice by mistake keeps one take (the cleaner one); every other pause, breath and word stays. List each removed
     retake (time, words) in the report.
 
+33. (1 Dec 2026) For 26/11 the user may not read script v1: they may record their own words for a human touch, or send
+    a new script. Either way the recording decides (§33.3, §36.7): transcribe it, follow it, fact-check every new claim
+    against `films/2611/research/evidence.md` (research what is missing), and flag only what cannot be verified.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.
