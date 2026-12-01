@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+# .venv312 這種帶版號的沒被 .venv/ 擋到，2026-07-30 因此把整個 venv commit 進去過。
+# 註解必須自己一行：gitignore 的 # 只有在行首才是註解，寫在 pattern 後面會被當成 pattern 的一部分。
+.venv*/
+crv-out/
+*.mp4
+*.wav
+
+# ...except the committed test fixtures: the mlx VAD tests need a real speech
+# sample, and generating one at test time would tie them to macOS `say`.
+!tests/fixtures/*.wav
+*.jpg
+!docs/*.jpg
+.gstack/
+dist*/
+
+# benchmark: evidence images are committed, working files are not
+!benchmark/results/**/*.jpg
+benchmark/work/
+benchmark/*.log

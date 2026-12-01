@@ -1,0 +1,47 @@
+{
+  "name": "watchvideo",
+  "version": "0.2.2",
+  "description": "Local video analyzer for Claude Code with three modes: hook (first 20 seconds only, one contact sheet per video, built for studying a whole competitor roster), condensed, and forensic (1 frame per second). Downloads with yt-dlp, tiles frames with ffmpeg, transcribes locally with Whisper, reads the sheets with Claude vision, researches the topic, and writes a dated run folder with the transcript and the hook/format/topic breakdown.",
+  "keywords": [
+    "claude-code",
+    "claude",
+    "skill",
+    "video-analysis",
+    "transcription",
+    "whisper",
+    "yt-dlp",
+    "ffmpeg",
+    "hook-analysis",
+    "content-research",
+    "video-transcript",
+    "creator-tools",
+    "contact-sheet",
+    "competitor-research"
+  ],
+  "homepage": "https://github.com/charlesdove977/watchvideo#readme",
+  "bugs": {
+    "url": "https://github.com/charlesdove977/watchvideo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charlesdove977/watchvideo.git"
+  },
+  "license": "MIT",
+  "author": "Charles J Dove",
+  "type": "commonjs",
+  "bin": {
+    "watchvideo": "bin/watchvideo.js"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "test": "node bin/watchvideo.js --version && echo 'OK'"
+  }
+}
