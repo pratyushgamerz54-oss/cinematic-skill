@@ -481,6 +481,10 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
     only an estimate; never speed up, slow down, cut or tighten the recording; the scenes fit the audio. This replaces
     the earlier "tighten dead air / slight tempo lift" allowance.
 
+32. (1 Dec 2026) **Retakes go, nothing else** (user: "Retake wale doharaav hata dena, baaki sab waisa hi"): a line said
+    twice by mistake keeps one take (the cleaner one); every other pause, breath and word stays. List each removed
+    retake (time, words) in the report.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.

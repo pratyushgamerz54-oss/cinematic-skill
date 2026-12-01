@@ -23,7 +23,8 @@ do not apply.
    (`tools/storyteller_voice.sh --genre=crime|history|science|horror|reel`, `tools/studio_voice.sh`),
    listen with Whisper (`tools/whisper_words.py`), treat the recording as the source of truth, and make the film
    exactly as long as the recording: no speeding, slowing, cutting or tightening of the audio to hit a length
-   (user, 1 Dec 2026: "jitna der ka audio utna hi der ka scene").
+   (user, 1 Dec 2026: "jitna der ka audio utna hi der ka scene"). Only retakes (a line said twice by mistake) are
+   removed ("retake wale doharaav hata dena, baaki sab waisa hi"), and listed in the report.
 5. **No scene-plan approval**: straight to the finished film, pass the 12 checks of §35, deliver, and add the
    film to `films/STYLE-LOG.md`.
 6. Facts apart from allegation and speculation; reconstructions labelled; free tools only; no Composio.

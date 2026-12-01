@@ -35,7 +35,7 @@ reached from here. The other skills are tools that this skill calls.
    let the user hear before/after. **Listen with Whisper**: `python3 tools/whisper_words.py vo_clean.wav
    words.json --model medium`. **The recording is the source of truth**: list wording changes, fact-check new
    claims. **Length = the recording's length** (no target): never speed up, slow down, cut or tighten the audio; the
-   scenes fit the audio.
+   scenes fit the audio. Only exception: remove retakes (a line said twice by mistake), listed in the report.
 6. **No scene-plan approval.** Go straight to the finished film (§33.4-33.10): `production.json` → assets with
    licences → 3D → maps → graphics → assembly on the Whisper words → sound → grade → captions → render. Send at
    most one 20 s test as an update. Stop mid-way only for what only the user can give.
