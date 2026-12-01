@@ -27,6 +27,8 @@ do not apply.
 6. Facts apart from allegation and speculation; reconstructions labelled; free tools only; no Composio.
 7. **Send each deliverable the moment it is ready** (user, 26 Nov 2026: "jaise hi jiska kaam ho wo de dena"):
    the film first (caption-free share copy, then the captioned film), then the reel, then SRTs and thumbnails.
+8. **Hooks vary** (user, 1 Dec 2026): a hook at the end of every chapter, but not all sensational: some raise a
+   question, some open new evidence, some let the viewer feel the human loss.
 
 ## Toolkit (keep using these skills)
 

@@ -20,7 +20,14 @@ Last updated: 26 Nov 2026. All work is on `main` (the user asked for it, so new 
 
 ---
 
-## NOW (30 Nov 2026): where the work stands, and how to continue
+## NOW (1 Dec 2026): 26/11 film + reel at Stop 2
+
+`films/2611/`: direction approved (with the user's corrections, §3 item 28). Script v1 sent for approval:
+`voice-over/script_v1.md` (film, ~16,700 chars, ~25 min estimate, 10 recording files P00-P08 with P05a/P05b),
+`voice-over/reel_script_v1.md` (~780 chars, ~60-68 s, one file REEL), `voice-over/humanizer_changes.md`,
+`research/evidence.md` (38 claims). Next: on approval, wait for the user's recordings; no production before them.
+
+## Earlier (30 Nov 2026): where the work stood
 
 **All recent work is on branch `ccr-961c9e25-hkgvpl`** (not yet on main). A new session first runs
 `git fetch origin ccr-961c9e25-hkgvpl && git merge --no-edit FETCH_HEAD`.
@@ -454,6 +461,15 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
 27. (26 Nov 2026) **Send each file as soon as it is ready** ("jaise hi jiska kaam ho wo de dena", "ek baar
     me mat do"): the film first (caption-free share copy, then the captioned film), then the reel, then SRTs
     and thumbnails; never hold everything for one message.
+
+28. (1 Dec 2026) Topic **26/11: a ~30-min film + a separate 1-min reel** (`films/2611/`). Direction approved with
+    corrections: keep the case-diary idea, the 60-hour time bar and real people's testimony; central hook in the user's
+    words ("दस हमलावर... समंदर के रास्ते... लगभग साठ घंटे... हमलावरों को रोकने में इतना वक़्त क्यों लगा?");
+    NSG timing only from official records; Headley's trips: DOJ (5) and the 2016 deposition (7 to Mumbai) kept apart;
+    Lakhvi/Mir sentences were for terror financing, not for the 26/11 conspiracy; Rana's latest court stage checked on
+    the recording day; Oberoi and Trident counted together.
+29. (1 Dec 2026) **Hooks vary** (user): every chapter ends on a hook, but not every hook is sensational: some raise a
+    question, some open new evidence, some make the viewer feel the human loss. Label each hook's kind in the script.
 
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
