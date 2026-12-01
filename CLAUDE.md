@@ -1,32 +1,30 @@
-# Standing order for documentaries in this repo
+# Standing order for every video in this repo
 
-**The only rulebook for every documentary is [`MASTER_PROMPT.md`](MASTER_PROMPT.md)** (user, 30 Nov 2026:
-"Purane niyam hatao, naye format pe shift ho jao, lekin apni skill mat bhulo"). Read it in full at the start of
-every new session that makes or continues a documentary, and follow it exactly. All older standing orders
-(fixed YouTube intro, one approval stop, fixed 5:18 length, dark thriller look for every film, fixed reel format,
-fixed 50-line script, globe shots, etc.) are **removed**; they are in git history only and do not apply.
+**Start every video task with the master skill `skills/cinematic-master/SKILL.md` (`/cinematic-master`).**
+This repo is the user's single home for video work (user, 1 Dec 2026: "agli baar sirf cinematic skill choose
+karna pade"): every skill from the user's other repos is copied into `repos/` and linked in `.claude/skills/`,
+and the master skill routes to all of them.
 
-What stays from before is **only the toolkit**: the skills, scripts, engine and environment notes below. Use them
-to execute what `MASTER_PROMPT.md` asks for; they never override it.
+**The rulebook is [`MASTER_PROMPT.md`](MASTER_PROMPT.md)**, read in full at the start of every session that
+makes a video. Sections 27, 33, 35 and 36 were rewritten at the user's order (30 Nov 2026); 38 holds the
+user's standing visual orders, 39 the lessons from the reference channels, 40 our 3D storytelling method. The
+editing playbook (what each line gets, how each element is made) is
+`skills/cinematic-master/references/editing-playbook.md`. Older standing orders (fixed intro, one approval
+stop, 5:18 length, one dark look, fixed reel format, globe shots, asking the video type, scene-plan approval)
+do not apply.
 
-## The workflow in short (details in MASTER_PROMPT.md §32-36)
+## The workflow in short (MASTER_PROMPT.md §33, §36)
 
-1. User sends a topic → **first ask what type of video it is** (investigation, history, science mystery, what-if,
-   explainer, biography, …). Then research.
-2. **Approval 1 — direction:** research findings, verified facts, central question, narrative angle, human
-   connection, structure, revelations, duration, sources, visual opportunities, the approach chosen for research /
-   script / visuals / editing (1-2 lines each), and **one signature visual idea**, saying what is different from
-   the previous videos and why.
-3. **Approval 2 — full Hindi voice-over script** (natural conversational Hindi, no greeting, strongest hook first).
-4. Voice-over arrives → **first clean it to studio quality** (user, 30 Nov 2026: "surrounding noise hata dena...
-   studio level mic... emotion bhi"): `tools/studio_voice.sh in.mp3 out.wav` (ElevenLabs Audio Isolation, then
-   denoise, de-ess, warm/presence EQ, light compression, -16 LUFS). Keep every emotion, pause and whisper: no heavy
-   compression, never change speed or pitch. Listen-check before and after; work only from the cleaned file. **The recording is the source of truth** (user, 30 Nov 2026: the user may change the voice-over text while recording): transcribe what is actually spoken, use that wording for timing, captions, scenes and visuals (not the approved script), list the changes for the user, and fact-check any changed or new claim. Then analyse the real audio (Whisper word timestamps) → **Approval 3 — scene-by-scene plan**
-   in the §33.18 format.
-5. Then execute to the final render without further stops (only a missing credential, payment or input stops it):
-   assets with licences → visuals → animation → edit → sound → grade → render → QC → deliver.
-6. Always separate verified facts from allegation and speculation, in script and visuals. Never present AI or
-   recreated visuals as evidence. Report only work that was really done.
+1. Topic → decide the video type yourself → research → evidence sheet.
+2. **Stop 1: direction note** (type, question, angle, verified facts, story shape and emotional curve,
+   signature idea, hero 3D model, genre skin, what differs from the last film per `films/STYLE-LOG.md`).
+3. **Stop 2: scene-wise Hindi script** with each scene's emotion, passed through `/hindi-humanizer`.
+4. **Wait for the user's recording.** Then clean it (`tools/storyteller_voice.sh`, `tools/studio_voice.sh`),
+   listen with Whisper (`tools/whisper_words.py`), treat the recording as the source of truth, and make the film
+   exactly as long as the recording.
+5. **No scene-plan approval**: straight to the finished film, pass the 12 checks of §35, deliver, and add the
+   film to `films/STYLE-LOG.md`.
+6. Facts apart from allegation and speculation; reconstructions labelled; free tools only; no Composio.
 
 ## Toolkit (keep using these skills)
 
@@ -35,13 +33,17 @@ to execute what `MASTER_PROMPT.md` asks for; they never override it.
 | The board, camera, voice timing, sound, captions, render | `cinematic-film` (`skills/cinematic-film`; engine `scripts/engine.py`, `render.py`, `make_beats.py`, `split_takes.py`, `build_narration.py`, `build_sfx.py`, `mix_soundtrack.py`, `burn_captions.py`, `fetch_commons.py`, `prep_clips.py`, `make_globe.py`) |
 | 2D engine items | `Timeline`, `Counter`, `BigText`, `Card`, `Stamp`, `PenMark`, `StringLine`, `PaperDoc`, `BarChart`, `GeoMap` (+ `Route`, `XMarker`), `film.mood(...)`, `engine.Hud` |
 | 3D objects, buildings, terrain, environments | three.js pages (patterns in `area51/assets/3d/`, `mod/assets/3d/`), `threejs-scene`, `exploded-view`; real terrain `area51/tools/make_terrain.py`; check with `site-check`; record with `frame-capture` |
-| Blender 3D direction | `animation-direction` (Documentry-skills) |
+| Blender 3D (model, Rigify rig, animate, Cycles) | `bpy` 5.3 (`skills/cinematic-master/tools/setup.sh`), `/animation-direction` |
+| Real-map animation | `templates/3d/terrain.html` + `terra.js`, `tools/helpers/make_terrain.py` |
+| Sound effects in code, listening to audio | `/earshot`, `/real-sound` (`repos/earshot`) |
 | Motion graphics / kinetic type | HyperFrames (`/hyperframes`, `/hyperframes-registry`, `/motion-doctrine`, `/cut-the-curve`), engine items |
 | React motion graphics, map flights | Remotion skills (Mapbox/MapTiler/Cesium keys needed for map tiles) |
 | AI stills / clips (illustration only, labelled) | `motion-assets`, `alpha-cutout` |
 | Charts, infographics | `dataviz` |
-| Hand-drawn 2D animation | `/claude-animation` (Documentry-skills), lemo-opuscar styles |
-| Voice | ElevenLabs (key via proxy, send `xi-api-key: dummy`); user's preferred narrator: Viraj (`CN3wrf4wja2qO5yPhs0E`, or `uuyFQegRan8rpIQCGu9K`); the free plan refuses library voices over the API (402) → user generates on the website, or George `JBFqnCBsd6RMkjVDRZzb` (`eleven_multilingual_v2`). Never speed the voice up. Eleven v3 takes ~2,000-2,300 characters per generation: give the script in parts cut at section boundaries. |
+| Hand-drawn 2D animation | `/claude-animation` (`repos/claude-animation-skill`), `/lemo-opuscar` styles |
+| Watching / studying videos | `/watch`, `/watchvideo`, `/claude-watch`, `/claude-real-video`, `/video-perception`, `/ootto-watch-video` |
+| All other skills and when to use them | the table in `skills/cinematic-master/SKILL.md` |
+| Voice | **The user records the voice-over themselves** (MASTER_PROMPT.md §33.2); TTS only when the user asks for it (ElevenLabs via proxy, `xi-api-key: dummy`; free plan refuses library voices). Never speed the voice up beyond a slight tempo lift without pitch change. |
 | Word timing | Whisper / faster-whisper locally on the real recording |
 | Reference projects (techniques only, not rules) | `saanp/`, `tut/`, `area51/` (finish.sh, 3D terrain, aircraft), `mod/` |
 

@@ -422,6 +422,18 @@ The user stopped all work on 30 Nov (18f). The user may record the voice themsel
 22. (30 Nov 2026) "Mai script me voiceover wale part me changes kar sakta hu, to jo nayi audio aayegi uske hisab se
     aage ka kaam karna": the recording, not the script, decides the final wording. Transcribe it, follow it,
     list the differences and fact-check new claims.
+23. (30 Nov 2026) Sections 27, 33, 35 and 36 of the rulebook are not followed: our own versions replace them
+    (now in `MASTER_PROMPT.md`). I decide the video type myself; stops are only the direction note and the
+    scene-wise script; then wait for the recording; no scene-plan approval.
+24. (30 Nov 2026) Visual orders (MASTER_PROMPT.md §38): 3D for most explaining, high quality, modelling, rigging
+    and animation done by us; attacks reconstructed in 3D; real footage with data and the key point underlined;
+    maps as animation on a real map; Whisper to listen; advanced transitions; changing backgrounds (sometimes
+    real); every film a bit different; play with emotion; storyteller approach.
+25. (30 Nov 2026) Study Nitish Rajput, Professor Of How and Dhruv Rathee (§39) and use 3D the way Professor Of
+    How tells stories, in our own way (§40), never copying.
+26. (1 Dec 2026) Put every skill and everything learned into this repo as one master skill
+    (`skills/cinematic-master`), so that next time only this repo is chosen; merge and push. The full editing
+    pack is `skills/cinematic-master/references/editing-playbook.md`.
 
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
