@@ -25,6 +25,8 @@ do not apply.
 5. **No scene-plan approval**: straight to the finished film, pass the 12 checks of §35, deliver, and add the
    film to `films/STYLE-LOG.md`.
 6. Facts apart from allegation and speculation; reconstructions labelled; free tools only; no Composio.
+7. **Send each deliverable the moment it is ready** (user, 26 Nov 2026: "jaise hi jiska kaam ho wo de dena"):
+   the film first (caption-free share copy, then the captioned film), then the reel, then SRTs and thumbnails.
 
 ## Toolkit (keep using these skills)
 

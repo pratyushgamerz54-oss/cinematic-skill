@@ -42,7 +42,12 @@ fixed), estimated timing (`tools/est_timing.py` -> `audio/timing.json`, `timing_
 then send mod/out/film_silent.mp4, mod/reel/out/reel_silent.mp4, timing_sheet.md (film) and reel/timing_sheet.md.
 Footage (1989 border, Wikimedia 429) is optional: the scene falls back to the Berlin 3D map and the 9 Nov 1989 photo.
 
-**Area 51 (`area51/`)** is built up to the final render: `bash area51/tools/finish.sh` renders and finishes it.
+**Area 51 (`area51/`), delivered 26 Nov 2026:** caption-free film share copy (8:39), reel with highlighter
+captions + reel SRT, both thumbnails. The user stopped there ("itna me hi"): the captioned film and the film SRT
+were NOT made. `film_raw.mp4` (2.1 GB) is not in git, so a fresh container re-renders it first:
+`bash area51/tools/finish.sh`. Captions only: `python3 skills/cinematic-film/scripts/burn_captions.py --project
+area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/area51_final.mp4` (~25 min) and
+`--srt-only --out out/captions.srt`.
 
 ## PLAYBOOK: the exact order that worked for Area 51 (copy it for every topic)
 
@@ -444,6 +449,9 @@ Footage (1989 border, Wikimedia 429) is optional: the scene falls back to the Be
 26. (1 Dec 2026) Put every skill and everything learned into this repo as one master skill
     (`skills/cinematic-master`), so that next time only this repo is chosen; merge and push. The full editing
     pack is `skills/cinematic-master/references/editing-playbook.md`.
+27. (26 Nov 2026) **Send each file as soon as it is ready** ("jaise hi jiska kaam ho wo de dena", "ek baar
+    me mat do"): the film first (caption-free share copy, then the captioned film), then the reel, then SRTs
+    and thumbnails; never hold everything for one message.
 
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
