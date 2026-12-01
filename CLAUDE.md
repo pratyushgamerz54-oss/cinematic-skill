@@ -19,7 +19,8 @@ do not apply.
 2. **Stop 1: direction note** (type, question, angle, verified facts, story shape and emotional curve,
    signature idea, hero 3D model, genre skin, what differs from the last film per `films/STYLE-LOG.md`).
 3. **Stop 2: scene-wise Hindi script** with each scene's emotion, passed through `/hindi-humanizer`.
-4. **Wait for the user's recording.** Then clean it (`tools/storyteller_voice.sh`, `tools/studio_voice.sh`),
+4. **Wait for the user's recording.** Then clean it to studio level and tone it for the film's kind
+   (`tools/storyteller_voice.sh --genre=crime|history|science|horror|reel`, `tools/studio_voice.sh`),
    listen with Whisper (`tools/whisper_words.py`), treat the recording as the source of truth, and make the film
    exactly as long as the recording.
 5. **No scene-plan approval**: straight to the finished film, pass the 12 checks of §35, deliver, and add the

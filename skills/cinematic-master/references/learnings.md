@@ -3,6 +3,8 @@
 Newest first. Add every new technique, fix or limit here with the date.
 
 ## 2026-12-01
+- `tools/storyteller_voice.sh ... --genre=crime|history|science|horror|reel`: tone presets on top of --deep/--bright
+  (bass, presence, air, compression, high-pass, loudness; reel = -14 LUFS for phones). Tested on a test tone.
 - `tools/blender_render.py scene.blend out/ --samples 128`: resumable Cycles render (one PNG per frame, a
   `.part.png` renamed when done, existing frames skipped; tested: a second run rendered only the missing frames).
   `--every 4` for a quick preview of the whole move.

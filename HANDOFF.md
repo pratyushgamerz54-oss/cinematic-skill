@@ -471,6 +471,11 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
 29. (1 Dec 2026) **Hooks vary** (user): every chapter ends on a hook, but not every hook is sensational: some raise a
     question, some open new evidence, some make the viewer feel the human loss. Label each hook's kind in the script.
 
+30. (1 Dec 2026) **Voice refined to the film's kind** (user: "studio level tak bg noise treble mids base aur clarity
+    aur... jispe video bana rhe hai log uske type ka"): every recording is checked, cleaned to studio level (noise,
+    bass, mids, treble, clarity) and toned for the film's kind so the emotion lands: `tools/storyteller_voice.sh
+    in out.wav --genre=crime|history|science|horror|reel` (26/11 film: crime; its reel: reel). Before/after to the user.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.
