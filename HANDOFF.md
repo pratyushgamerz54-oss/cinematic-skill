@@ -28,6 +28,8 @@ Last updated: 26 Nov 2026. All work is on `main` (the user asked for it, so new 
 `research/evidence.md` (38 claims). Next: on approval, wait for the user's recordings; no production before them.
 Update: the user sent their own script (`voice-over/user_script_v1.pdf`, ~28-31 min est.); review with 7 fact fixes in
 `voice-over/user_script_review.md`. Next: the user records it; the recording decides.
+Then the user asked me to make exactly those 7 fact fixes and nothing else: `voice-over/2611_case_diary_P00-P08_v2.pdf`
+(text: `user_script_v2.txt`, ~26,500 chars, ~35-39 min est.). This is the script the user records.
 
 ## Earlier (30 Nov 2026): where the work stood
 
