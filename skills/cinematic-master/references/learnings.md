@@ -3,6 +3,11 @@
 Newest first. Add every new technique, fix or limit here with the date.
 
 ## 2026-12-01
+- `tools/blender_render.py scene.blend out/ --samples 128`: resumable Cycles render (one PNG per frame, a
+  `.part.png` renamed when done, existing frames skipped; tested: a second run rendered only the missing frames).
+  `--every 4` for a quick preview of the whole move.
+- User's orders: realistic 3D always at full Cycles quality whatever the render time; news/film clips only as
+  short commented excerpts the user sends (MASTER_PROMPT.md §40.5, §40.6).
 - Everything is now in this repo (cinematic-skill): the master skill `skills/cinematic-master`, all skills of the
   user's other repos under `repos/` and linked in `.claude/skills/`, the rulebook `MASTER_PROMPT.md`.
 - Studying other creators' videos without the video file: `yt-dlp --js-runtimes node -f sb0 URL` saves the

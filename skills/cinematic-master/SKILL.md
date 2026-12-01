@@ -65,6 +65,11 @@ reached from here. The other skills are tools that this skill calls.
 - **Professor Of How's way of telling the story through 3D, in our own look**: hero 3D model as home base (no
   presenter), real photo/map matched into the 3D, forensic replay (dollhouse cutaways, ghost trails with
   timestamps, freeze-and-orbit), coded figures, real photo ID cards for named people.
+- **3D at full quality whatever the time** (user, 1 Dec 2026): realistic shots in Cycles at 128+ samples with
+  `tools/blender_render.py` (resumable, background); three.js only for maps, terrain and simple diagrams.
+  Detailed, but a look of our own, never like the reference channels' figures.
+- **News and film clips** only as short, credited, commented excerpts that the user sends, listed in the report
+  as copyrighted (MASTER_PROMPT.md §40.6); free-licence footage first.
 - **Real footage in every film**; data sits on real footage and its key point is **underlined** on the word.
 - **Maps as 2D/2.5D animation on a real map** (satellite, Black Marble, terrain): `templates/3d/terrain.html`
   + `terra.js`, `tools/helpers/make_terrain.py`.
@@ -84,7 +89,7 @@ reached from here. The other skills are tools that this skill calls.
 | Board, camera, Hindi text, word-timed items, captions, render | `/cinematic-film` (`skills/cinematic-film`: `engine.py`, `render.py`, `burn_captions.py`, `fetch_commons.py`, `prep_clips.py`…) |
 | Listen to audio: word timestamps | `tools/whisper_words.py` (faster-whisper, local, free) |
 | Voice clean-up and storyteller tone | `tools/storyteller_voice.sh`, `tools/studio_voice.sh` |
-| High-quality 3D: model, rig, animate, render | Blender as Python module (`bpy` 5.3) + `/animation-direction` |
+| High-quality 3D: model, rig, animate, render | Blender as Python module (`bpy` 5.3) + `/animation-direction`; full-quality resumable render `tools/blender_render.py` |
 | Real-time 3D scenes, buildings, vehicles, terrain; exploded and cutaway explainers | `/threejs-scene`, `/exploded-view`, templates in `templates/3d/`, `area51/assets/3d/`, `mod/assets/3d/` |
 | Record a 3D / web page to smooth video; check it | `/frame-capture`, `/site-check` |
 | Real-map animation | `templates/3d/terrain.html`, `terra.js`, `tools/helpers/make_terrain.py` |

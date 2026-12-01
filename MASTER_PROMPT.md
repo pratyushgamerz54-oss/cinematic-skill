@@ -2349,11 +2349,28 @@ take inspiration for how to edit, tell the story and do everything, never copy.
 - Build in Blender (`pip install bpy==5.3.0`): modelling, materials, Rigify rigs (tested: the human rig
   generates with 706 bones), keyframed animation and camera. Free textures and HDRIs from Poly Haven, free CC
   models from Sketchfab (credited).
-- Most 3D is rendered in three.js: export from Blender to GLB with animation (tested), light and render it in
-  a three.js page, and record it with `/frame-capture`. This is the fast path for long moving shots.
-- Cycles only for short hero shots: 1080p at 32 samples with denoise took about 33 s a frame (about 1 hour for
-  a 4 s shot at 30 fps). EEVEE has no GPU here and took about 50 s a frame, so it is not used.
+- Full quality, whatever the time (user, 1 Dec 2026: "3d wala kaam waise hi karo bhale kitna bhi time lage...
+  details hona chahiye, lekin thoda hat ke ki copy na lage"): every realistic 3D shot is rendered in Cycles at
+  full quality (1080p, 128+ samples, adaptive sampling, denoise, motion blur), never cut down to save time.
+  Measured: about 33 s a frame at 32 samples on 4 CPUs, so a 4 s shot takes one to several hours and a film's
+  3D can take a day or more. Render with `tools/blender_render.py` (one PNG per frame, resumable: run it again
+  after any stop and it continues), in the background, one shot at a time, and keep working on other parts
+  meanwhile. Render `--every 4` first as a preview of the move, check it, then fill in.
+- three.js (Blender → GLB → `/frame-capture`) only for real-time map and terrain scenes and simple diagrams, not as
+  a cheaper stand-in for a realistic 3D shot. EEVEE has no GPU here (about 50 s a frame), so it is not used.
+- Detailed but our own: the look must not resemble the reference channels' figures or renders (§40.2); the
+  direction note names what makes this film's 3D look its own.
 - Every 3D shot is checked as a still before it is rendered, and once more in the contact sheet (35).
 
-40.6 Respect: no gore, no real victims, no glorifying attackers; reconstructions show only what the sources
+40.6 News channel and film clips (user, 1 Dec 2026: "news channel aur filmo ki clips chahiye to le le"). The
+user's OK is not the copyright owner's licence, so these are used only like this: free-licence and public-domain
+footage first (Wikimedia Commons, NASA, US government and DVIDS, Internet Archive public domain); a copyrighted
+news or film clip only as a short excerpt (the few seconds that make the point) used for reporting or
+commentary, with something added (framed, the source on screen, the narration analysing it); news footage before
+film footage, and a film clip never as evidence (labelled "फिल्म का दृश्य"); every such clip credited in
+`credits.md` and listed in the report as a copyrighted excerpt so the user can decide before uploading. The
+risk is the user's: a Content ID claim, lost monetisation or a copyright strike. YouTube's video host is blocked
+here, so the user downloads these clips and sends them (or names the exact clip and time).
+
+40.7 Respect: no gore, no real victims, no glorifying attackers; reconstructions show only what the sources
 establish, and are labelled "प्रतीकात्मक 3D पुनर्निर्माण".

@@ -106,6 +106,10 @@ What the references do, and our version:
 | Courtroom / office reconstruction | PoH court with figures and cameras | Used for proceedings, with the real judgment card cut in |
 | Bright stylised world for business | PoH Starlink toy village | For business/tech explainers: a clean miniature world (tilt-shift look), still 3D |
 
+Quality: every realistic 3D shot in Cycles at full quality, however long it takes (MASTER_PROMPT.md §40.5,
+`tools/blender_render.py`). Our figures and renders must not look like the references' (no uniform neon-green
+mannequins, no copied compositions): clay, stone or matte-cloth finishes, the film's own palette and light.
+
 Shot sizes in every 3D scene: wide (where) → medium (what) → detail (the object that matters). Light follows
 emotion. Pipeline and render limits: §40.5 (Blender → GLB → three.js + frame-capture; Cycles for hero shots).
 
@@ -136,9 +140,10 @@ emotion. Pipeline and render limits: §40.5 (Blender → GLB → three.js + fram
 - **Footage behind data**: numbers sit on real footage of what they count (§38.3).
 - **Footage in a window**: a smaller frame inside a designed background, with a source line, when the clip is low
   resolution.
-- Sources: Wikimedia Commons, public archives, NASA, US government, Internet Archive public domain; always
-  credited. Re-enactment or film clips (as Dhruv uses) are only shown when free-licensed or clearly fair, labelled
-  "फिल्म का दृश्य" / "पुनर्निर्माण".
+- Sources: Wikimedia Commons, public archives, NASA, US government, Internet Archive public domain first; always
+  credited. News or film clips (as Dhruv and Nitish use) only as short excerpts for reporting or commentary, with
+  the source on screen and the narration analysing them, film clips never as evidence and labelled "फिल्म का
+  दृश्य"; the user sends them and the report lists them as copyrighted (MASTER_PROMPT.md §40.6).
 
 ## 8. Evidence, documents and reports
 
