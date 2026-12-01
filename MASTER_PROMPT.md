@@ -1949,8 +1949,9 @@ user sends their recording. Research and asset searches may continue meanwhile, 
 3. Read the emotion of the recording: where the voice slows, drops or rises. These moments become the
    emotional beats of the edit (section 38.9).
 4. Compare it with the approved script. List changed lines, and fact-check any new or changed claim.
-5. The film is exactly as long as the recording. I only tighten dead air and over-long gaps, keep emotional
-   pauses, and report what I changed.
+5. The film is exactly as long as the recording (user, 1 Dec 2026: "jitna der ka audio utna hi der ka scene").
+   The script's estimated length is no target: I never speed up, slow down, cut or tighten the recording to reach
+   one. The scenes are made to fit the audio, never the audio to fit the scenes.
 
 33.4 The production sheet (`films/<slug>/production.json`). One entry per spoken line: start, end, the words,
 the line's purpose (hook, context, evidence, explanation, turning point, emotion, conclusion), the visual, its

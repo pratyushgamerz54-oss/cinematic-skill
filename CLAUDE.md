@@ -22,7 +22,8 @@ do not apply.
 4. **Wait for the user's recording.** Then clean it to studio level and tone it for the film's kind
    (`tools/storyteller_voice.sh --genre=crime|history|science|horror|reel`, `tools/studio_voice.sh`),
    listen with Whisper (`tools/whisper_words.py`), treat the recording as the source of truth, and make the film
-   exactly as long as the recording.
+   exactly as long as the recording: no speeding, slowing, cutting or tightening of the audio to hit a length
+   (user, 1 Dec 2026: "jitna der ka audio utna hi der ka scene").
 5. **No scene-plan approval**: straight to the finished film, pass the 12 checks of §35, deliver, and add the
    film to `films/STYLE-LOG.md`.
 6. Facts apart from allegation and speculation; reconstructions labelled; free tools only; no Composio.
@@ -48,7 +49,7 @@ do not apply.
 | Hand-drawn 2D animation | `/claude-animation` (`repos/claude-animation-skill`), `/lemo-opuscar` styles |
 | Watching / studying videos | `/watch`, `/watchvideo`, `/claude-watch`, `/claude-real-video`, `/video-perception`, `/ootto-watch-video` |
 | All other skills and when to use them | the table in `skills/cinematic-master/SKILL.md` |
-| Voice | **The user records the voice-over themselves** (MASTER_PROMPT.md §33.2); TTS only when the user asks for it (ElevenLabs via proxy, `xi-api-key: dummy`; free plan refuses library voices). Never speed the voice up beyond a slight tempo lift without pitch change. |
+| Voice | **The user records the voice-over themselves** (MASTER_PROMPT.md §33.2); TTS only when the user asks for it (ElevenLabs via proxy, `xi-api-key: dummy`; free plan refuses library voices). Never change the voice's speed or cut it (user, 1 Dec 2026). |
 | Word timing | Whisper / faster-whisper locally on the real recording |
 | Reference projects (techniques only, not rules) | `saanp/`, `tut/`, `area51/` (finish.sh, 3D terrain, aircraft), `mod/` |
 

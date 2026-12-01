@@ -476,6 +476,11 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
     bass, mids, treble, clarity) and toned for the film's kind so the emotion lands: `tools/storyteller_voice.sh
     in out.wav --genre=crime|history|science|horror|reel` (26/11 film: crime; its reel: reel). Before/after to the user.
 
+31. (1 Dec 2026) **The audio decides the length, untouched** (user: "jaruri nhi hai ki video ka length utna hi hoga...
+    uske chakkar me slow ya kat... aisa nhi karna hai, jitna der ka audio utna hi der ka scene"): the script's length is
+    only an estimate; never speed up, slow down, cut or tighten the recording; the scenes fit the audio. This replaces
+    the earlier "tighten dead air / slight tempo lift" allowance.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.
