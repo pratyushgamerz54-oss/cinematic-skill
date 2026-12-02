@@ -493,6 +493,11 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
     a new script. Either way the recording decides (§33.3, §36.7): transcribe it, follow it, fact-check every new claim
     against `films/2611/research/evidence.md` (research what is missing), and flag only what cannot be verified.
 
+34. (2 Dec 2026) **Hide the joins between recording parts** (user: "jab tu usko lagayega tab wah aisa lagega ki cut hai
+    to... koi sfx waha pe use karle ki waha pe ye na lage ki koi break tha"): same clean-up and room tone on both sides,
+    music bed across the join, and a fitting SFX on any join that still shows (26/11: case-diary page turn, low hit,
+    ambience swell). Listen to every join with earshot before the mix.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.

@@ -24,7 +24,10 @@ do not apply.
    listen with Whisper (`tools/whisper_words.py`), treat the recording as the source of truth, and make the film
    exactly as long as the recording: no speeding, slowing, cutting or tightening of the audio to hit a length
    (user, 1 Dec 2026: "jitna der ka audio utna hi der ka scene"). Only retakes (a line said twice by mistake) are
-   removed ("retake wale doharaav hata dena, baaki sab waisa hi"), and listed in the report.
+   removed ("retake wale doharaav hata dena, baaki sab waisa hi"), and listed in the report. Where the user's
+   parts are joined and a join sounds like a cut, hide it (user, 2 Dec 2026): match the room tone and tone of both
+   sides, keep the music bed running across, and put a fitting sound on the join (a case-diary page turn, a low hit,
+   a whoosh, an ambience swell) so no break is felt.
 5. **No scene-plan approval**: straight to the finished film, pass the 12 checks of §35, deliver, and add the
    film to `films/STYLE-LOG.md`.
 6. Facts apart from allegation and speculation; reconstructions labelled; free tools only; no Composio.

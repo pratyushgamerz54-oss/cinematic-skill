@@ -1953,6 +1953,9 @@ user sends their recording. Research and asset searches may continue meanwhile, 
    The script's estimated length is no target: I never speed up, slow down, cut or tighten the recording to reach
    one. The scenes are made to fit the audio, never the audio to fit the scenes. One exception (user, 1 Dec
    2026): a line said twice by mistake (a retake) keeps only its better take; I list each removed retake.
+   Joins between the user's recording parts must not sound like cuts (user, 2 Dec 2026): both sides get the same
+   clean-up and room tone, the score runs across the join, and where a join still shows, a fitting sound effect
+   covers it (page turn, low hit, whoosh, ambience swell), chosen for the scene. The voice itself is not cut.
 
 33.4 The production sheet (`films/<slug>/production.json`). One entry per spoken line: start, end, the words,
 the line's purpose (hook, context, evidence, explanation, turning point, emotion, conclusion), the visual, its
