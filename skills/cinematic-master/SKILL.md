@@ -110,6 +110,8 @@ reached from here. The other skills are tools that this skill calls.
 | Watch / study a video | `/watch` (frames + transcript), `/watchvideo` (hook / condensed / forensic), `/claude-watch` (hooks, retention), `/claude-real-video` (scene keyframes), `/video-perception`, `/ootto-watch-video`; `/watch-video` only when typed |
 | Another agent watching videos | `/claude-real-video-for-agents` |
 | Open-source CG/VFX tool ideas | `repos/awesome-cg-vfx-pipeline/README.md` |
+| Finding more video skills (589 repos, security-graded, with a 16-skill end-to-end test) | `repos/awesome-claude-video-skills/README.md`, `data/skills.json` |
+| Verify a render: contact sheet, MP4 spec check (resolution, fps, codec, duration), frozen HTML frames | `repos/motion-skills/tools/verify/` (`probe-mp4.sh out.mp4 1080x1920 30`, `contact-sheet.sh`, `seek-shot.sh`); the 19 iart-ai packs it lists live in their own repos |
 
 Not copied into this repo (too large or not a skill): the Blender source (`pratyushgamerz54-oss/blender`; we use
 the `bpy` wheel instead) and 3DGenStudio (`pratyushgamerz54-oss/3DGenStudio`; needs ComfyUI and a GPU). Clone them

@@ -3,6 +3,11 @@
 Newest first. Add every new technique, fix or limit here with the date.
 
 ## 2026-12-02
+- `repos/awesome-claude-video-skills` is a curated list, not a skill; its test found Claude Code with no skill makes a
+  passing film too: a skill earns its place by a look, a workflow or footage handling. Most relevant listed repos for us:
+  iart-ai/map-animation-skills (MIT), long-video → 9:16 clip cutters (ghost1412/shorts-generator, kvrancic/cutroom,
+  shasshhaank/ClipIt, all MIT), WhiteTowerAI/cut-as-code (MIT). Not yet copied (need the user's OK and add_repo).
+- `repos/motion-skills` is iart.ai's hub page (iart.ai itself is paid: not used); its free MIT verify scripts are useful.
 - `tools/voice_check.py in.mp3`: clipping %, harsh (2-5 kHz vs 150-500 Hz), honk (0.8-1.6 kHz), boom, noise floor,
   crest, per 30 s window, with suggested flags. `storyteller_voice.sh --tame` repairs shouty/clipped voice. Tested on a
   real narration take made harsh on purpose (clipping 2.2% → 0, harsh -3.6 → -17 dB, honk -1.1 → -6.6 dB); final

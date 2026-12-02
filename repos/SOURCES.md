@@ -21,5 +21,7 @@ Copied on 1 Dec 2026 (without .git) so that this repo holds every skill. Most co
 | `repos/awesome-cg-vfx-pipeline` | pratyushgamerz54-oss/awesome-cg-vfx-pipeline | `38cc025` |
 | `repos/humanizer`, `skills/hindi-humanizer` | Documentry-skills branch ccr-5eb89b67-auvg1o | `b66ebd7` |
 | `.claude/skills/{captions-overlay,changelog-video,cut-the-curve,motion-doctrine,oversized-cursor,seam-craft}` | pratyushgamerz54-oss/hyperframes (`.claude/skills`) | `556d449` |
+| `repos/awesome-claude-video-skills` | pratyushgamerz54-oss/awesome-claude-video-skills (2 Dec 2026; README, list data; the 45 MB preview GIFs left out) | `6625bc2` |
+| `repos/motion-skills` | pratyushgamerz54-oss/motion-skills (2 Dec 2026; README, verify scripts; showcase GIFs left out) | `e8ba1f4` |
 
 Not copied: the Blender source (pratyushgamerz54-oss/blender, use `pip install bpy==5.3.0`) and 3DGenStudio (needs ComfyUI and a GPU).
