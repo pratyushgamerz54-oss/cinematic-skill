@@ -504,6 +504,10 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
     `tools/storyteller_voice.sh ... --tame` (de-clip, 1 kHz cut, dynamic 3.2 kHz cut, more body, gentler peaks).
     Badly clipped parts cannot be fully restored: tell the user which minutes, and offer a re-record of those lines.
 
+36. (2 Dec 2026) **6 clips from every long film** (user: "jo long video bange usme se hi kuch specific part ka clip
+    kata... jaise professor of how... nitish rajput... kul 6 clip... jahan se baat suru hui ho... kuch suspense... kuch
+    knowledge"): self-contained, info-first, suspense, payoff. 26/11 plan: `films/2611/clips_plan.md`.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.
