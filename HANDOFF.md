@@ -506,7 +506,7 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
 
 36. (2 Dec 2026) **6 clips from every long film** (user: "jo long video bange usme se hi kuch specific part ka clip
     kata... jaise professor of how... nitish rajput... kul 6 clip... jahan se baat suru hui ho... kuch suspense... kuch
-    knowledge"): self-contained, info-first, suspense, payoff. 26/11 plan: `films/2611/clips_plan.md`.
+    knowledge"): self-contained, info-first, suspense, payoff; up to 3 min each ("3 minute tak chalega"). 26/11 plan: `films/2611/clips_plan.md`.
 
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.

@@ -40,7 +40,7 @@ do not apply.
 9. **Six clips from every long film** (user, 2 Dec 2026), cut the way Professor Of How and Nitish Rajput post
    theirs: each starts where a piece of information starts, holds some suspense, ends on a payoff or open question,
    so the viewer feels they learned something. Vertical 9:16, the film's visuals rebuilt for the frame, big captions,
-   in/out points on sentence boundaries from the Whisper words. Plan them with the script, cut them after the film.
+   in/out points on sentence boundaries from the Whisper words, each up to 3 minutes long. Plan them with the script, cut them after the film.
 
 ## Toolkit (keep using these skills)
 

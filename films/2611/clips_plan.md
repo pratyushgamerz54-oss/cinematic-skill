@@ -7,6 +7,7 @@ Picked now from the script (`voice-over/user_script_v2.txt`); the final in/out p
 
 Format: 1080x1920 vertical, the film's own visuals rebuilt for 9:16 (not a centre crop), large captions, a
 one-line hook title for the first 3 s, the 60-hour bar kept as the series mark, last 2 s: "पूरी केस डायरी: लंबे वीडियो में".
+Length: up to 3 min each (user, 2 Dec 2026: "3 minute tak chalega"); clips 4 and 5 stay as planned.
 Audio: the film's mix for that span, faded in/out on room tone; no voice is cut inside the clip.
 
 | # | Title (hook) | From → To | Kind | Est. |
