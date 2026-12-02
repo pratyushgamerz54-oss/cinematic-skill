@@ -2,6 +2,12 @@
 
 Newest first. Add every new technique, fix or limit here with the date.
 
+## 2026-12-02
+- `tools/voice_check.py in.mp3`: clipping %, harsh (2-5 kHz vs 150-500 Hz), honk (0.8-1.6 kHz), boom, noise floor,
+  crest, per 30 s window, with suggested flags. `storyteller_voice.sh --tame` repairs shouty/clipped voice. Tested on a
+  real narration take made harsh on purpose (clipping 2.2% → 0, harsh -3.6 → -17 dB, honk -1.1 → -6.6 dB); final
+  judgement still by ear.
+
 ## 2026-12-01
 - `tools/storyteller_voice.sh ... --genre=crime|history|science|horror|reel`: tone presets on top of --deep/--bright
   (bass, presence, air, compression, high-pass, loudness; reel = -14 LUFS for phones). Tested on a test tone.

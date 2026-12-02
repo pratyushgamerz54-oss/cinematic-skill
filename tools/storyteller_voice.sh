@@ -13,10 +13,13 @@
 #     science = clearer and brighter, crisp consonants
 #     horror  = darker, more body, more dynamics for whispers
 #     reel    = phone speakers: less low end, more presence, louder (-14 LUFS)
+#   --tame : harsh, shouty, distorted or "loudspeaker" voice (user, 2 Dec 2026): repairs clipping, cuts the
+#     boxy/megaphone 1 kHz tone, pulls 2-5 kHz down only when it gets loud (dynamic EQ), softer presence, more body,
+#     gentler peaks. Check first with: python3 tools/voice_check.py in.mp3
 set -euo pipefail
 in="$1"; out="$2"; shift 2
-iso=1; voice=normal; genre=none
-for a in "$@"; do case "$a" in --no-isolate) iso=0;; --deep) voice=deep;; --bright) voice=bright;; --genre=*) genre="${a#--genre=}";; esac; done
+iso=1; voice=normal; genre=none; tame=0
+for a in "$@"; do case "$a" in --no-isolate) iso=0;; --tame) tame=1;; --deep) voice=deep;; --bright) voice=bright;; --genre=*) genre="${a#--genre=}";; esac; done
 tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
 src="$in"
 if [ "$iso" = 1 ]; then
@@ -46,10 +49,16 @@ case "$genre" in
 esac
 add() { python3 -c "print(round($1+$2,2))"; }
 bass=$(add $bass $db); pres=$(add $pres $dp); air=$(add $air $da)
+# --tame: repair chain before the tone EQ, and a softer top / fuller body
+pre=""
+if [ "$tame" = 1 ]; then
+  pre="adeclip=w=55:o=75:a=8:t=10,equalizer=f=1100:t=q:w=1.4:g=-3,adynamicequalizer=dfrequency=3200:dqfactor=1.2:tfrequency=3200:tqfactor=1.2:threshold=12:ratio=2.5:range=6:attack=3:release=80:mode=cut,"
+  bass=$(add $bass 1.0); pres=$(add $pres -0.5); ratio=2.8
+fi
 # fine-tune after measuring/listening (optional): BASS_DB, BOOM_DB, MUD_DB, PRES_DB, AIR_DB override the preset
 bass=${BASS_DB:-$bass}; boom=${BOOM_DB:-$boom}; mud=${MUD_DB:-$mud}; pres=${PRES_DB:-$pres}; air=${AIR_DB:-$air}
 ffmpeg -hide_banner -loglevel error -y -i "$src" -af "\
-highpass=f=${hp},\
+${pre}highpass=f=${hp},\
 afftdn=nr=10:nf=-45:tn=1,\
 adeclick,\
 equalizer=f=110:t=q:w=0.9:g=${bass},\
@@ -61,6 +70,6 @@ deesser=i=0.4,\
 equalizer=f=6500:t=q:w=1.5:g=-1.0,\
 equalizer=f=12000:t=h:w=0.7:g=${air},\
 acompressor=threshold=-22dB:ratio=${ratio}:attack=10:release=150:makeup=2,\
-alimiter=limit=0.89:level=false,\
+alimiter=limit=0.89:level=false:attack=3,\
 loudnorm=I=${lufs}:TP=-1.5:LRA=10" -ar 48000 -ac 1 -c:a pcm_s24le "$out"
-echo "wrote $out (voice=$voice genre=$genre bass=$bass presence=$pres air=$air ratio=$ratio ${lufs} LUFS)"
+echo "wrote $out (voice=$voice genre=$genre tame=$tame bass=$bass presence=$pres air=$air ratio=$ratio ${lufs} LUFS)"

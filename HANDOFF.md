@@ -498,6 +498,12 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
     music bed across the join, and a fitting SFX on any join that still shows (26/11: case-diary page turn, low hit,
     ambience swell). Listen to every join with earshot before the mix.
 
+35. (2 Dec 2026) **Repair shouty / loudspeaker-like audio** (user: "agar audio aisa lage ki loud speaker ke tarah hai
+    yani chillane jaise... usko shi karo sunane layak kar dena"): `python3 tools/voice_check.py in.mp3` reports clipping,
+    harshness (2-5 kHz), boxy/megaphone tone (1 kHz), boom, noise and squashed dynamics, per 30 s window; then
+    `tools/storyteller_voice.sh ... --tame` (de-clip, 1 kHz cut, dynamic 3.2 kHz cut, more body, gentler peaks).
+    Badly clipped parts cannot be fully restored: tell the user which minutes, and offer a re-record of those lines.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.
