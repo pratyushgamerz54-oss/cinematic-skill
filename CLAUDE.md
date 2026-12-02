@@ -1,5 +1,8 @@
 # Standing order for every video in this repo
 
+**Moved (2 Dec 2026):** the master repo is now **pratyushgamerz54-oss/Cinematic-skill2** (a full copy of this one).
+Work there; this repo is the older copy.
+
 **Start every video task with the master skill `skills/cinematic-master/SKILL.md` (`/cinematic-master`).**
 This repo is the user's single home for video work (user, 1 Dec 2026: "agli baar sirf cinematic skill choose
 karna pade"): every skill from the user's other repos is copied into `repos/` and linked in `.claude/skills/`,

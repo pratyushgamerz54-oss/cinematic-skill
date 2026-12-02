@@ -508,6 +508,10 @@ area51 --video out/film_raw.mp4 --audio audio/mix.m4a --style clean --out out/ar
     kata... jaise professor of how... nitish rajput... kul 6 clip... jahan se baat suru hui ho... kuch suspense... kuch
     knowledge"): self-contained, info-first, suspense, payoff; up to 3 min each ("3 minute tak chalega"). 26/11 plan: `films/2611/clips_plan.md`.
 
+37. (2 Dec 2026) **Master repo is now pratyushgamerz54-oss/Cinematic-skill2** (user: "hamko ek master repo bana... kuch
+    bhi cinematic-skill me mat chorna atoz sab kuch"): all 7,511 files of cinematic-skill copied and checked byte for
+    byte, plus the user's notes in `docs/user-notes/`. New work goes to Cinematic-skill2; cinematic-skill is the older copy.
+
 ## 4. Environment notes (cloud environment "cinematic-skill")
 - **ElevenLabs:** the key is injected by the proxy, so send `xi-api-key: dummy`.
   - Free plan: 10,000 characters a month. Check `/v1/user/subscription` before recording.
